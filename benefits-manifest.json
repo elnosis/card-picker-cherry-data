@@ -1,0 +1,31 @@
+{
+  "version": "2026-12-06.1",
+  "updatedAt": "2026-12-06T09:30:00+09:00",
+  "note": "카드 피커 체리 혜택 데이터. 앱은 ETag 로 바뀐 파일만 내려받고, 실패하면 기기에 캐시된 데이터(없으면 앱 내장 데이터)로 동작합니다.",
+  "files": [
+    {
+      "key": "card",
+      "label": "카드 상품 혜택",
+      "file": "card-benefits.csv",
+      "rows": 67
+    },
+    {
+      "key": "membership",
+      "label": "멤버십 혜택",
+      "file": "membership-benefits.csv",
+      "rows": 7
+    },
+    {
+      "key": "issuer",
+      "label": "카드사 혜택",
+      "file": "issuer-benefits.csv",
+      "rows": 11
+    },
+    {
+      "key": "brand",
+      "label": "브랜드 혜택",
+      "file": "brand-benefits.csv",
+      "rows": 17
+    }
+  ]
+}

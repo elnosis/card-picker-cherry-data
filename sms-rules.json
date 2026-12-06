@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-04.1",
-  "updatedAt": "2026-12-04T11:30:00+09:00",
+  "version": "2026-12-06.1",
+  "updatedAt": "2026-12-06T09:40:00+09:00",
   "schema": 1,
   "note": "카드사별 이용 안내 문자 발신번호·키워드·파싱 정규식. 앱은 ETag 로 바뀐 경우에만 내려받고, 실패하면 내장 규칙으로 동작합니다. 발신번호는 카드사 대표 고객센터 번호이며, 앱 패키지명은 국내 PG 개발자 문서에 공개된 앱카드 패키지입니다.",
   "usageKeywords": [
@@ -18,8 +18,15 @@
   "senders": [
     {
       "issuer": "삼성카드",
-      "names": ["삼성카드", "삼성카드 승인", "삼성"],
-      "numbers": ["1588-8700", "1588-8900"],
+      "names": [
+        "삼성카드",
+        "삼성카드 승인",
+        "삼성"
+      ],
+      "numbers": [
+        "1588-8700",
+        "1588-8900"
+      ],
       "packages": [
         "kr.co.samsungcard.mpocket",
         "net.ib.android.smcard",
@@ -29,8 +36,13 @@
     },
     {
       "issuer": "신한카드",
-      "names": ["신한카드", "신한"],
-      "numbers": ["1544-7000"],
+      "names": [
+        "신한카드",
+        "신한"
+      ],
+      "numbers": [
+        "1544-7000"
+      ],
       "packages": [
         "com.shcard.smartpay",
         "com.shinhancard.smartshinhan",
@@ -39,8 +51,14 @@
     },
     {
       "issuer": "KB국민카드",
-      "names": ["KB국민카드", "국민카드", "KB카드"],
-      "numbers": ["1588-1688"],
+      "names": [
+        "KB국민카드",
+        "국민카드",
+        "KB카드"
+      ],
+      "numbers": [
+        "1588-1688"
+      ],
       "packages": [
         "com.kbcard.cxh.appcard",
         "com.kbstar.reboot",
@@ -49,20 +67,41 @@
     },
     {
       "issuer": "현대카드",
-      "names": ["현대카드", "현대"],
-      "numbers": ["1577-6000"],
-      "packages": ["com.hyundaicard.appcard"]
+      "names": [
+        "현대카드",
+        "현대"
+      ],
+      "numbers": [
+        "1577-6000"
+      ],
+      "packages": [
+        "com.hyundaicard.appcard"
+      ]
     },
     {
       "issuer": "롯데카드",
-      "names": ["롯데카드"],
-      "numbers": ["1588-8100"],
-      "packages": ["com.lcacApp", "com.lotte.lpay", "com.lottemembers.android"]
+      "names": [
+        "롯데카드"
+      ],
+      "numbers": [
+        "1588-8100"
+      ],
+      "packages": [
+        "com.lcacApp",
+        "com.lotte.lpay",
+        "com.lottemembers.android"
+      ]
     },
     {
       "issuer": "하나카드",
-      "names": ["하나카드", "하나"],
-      "numbers": ["1800-1111", "1599-1155"],
+      "names": [
+        "하나카드",
+        "하나"
+      ],
+      "numbers": [
+        "1800-1111",
+        "1599-1155"
+      ],
       "packages": [
         "com.hanaskcard.paycla",
         "com.hanaskcard.rocomo.potal",
@@ -71,33 +110,76 @@
     },
     {
       "issuer": "우리카드",
-      "names": ["우리카드", "우리"],
-      "numbers": ["1588-9955", "1599-5000"],
-      "packages": ["com.wooricard.wpay", "com.wooricard.smartapp"]
+      "names": [
+        "우리카드",
+        "우리"
+      ],
+      "numbers": [
+        "1588-9955",
+        "1599-5000"
+      ],
+      "packages": [
+        "com.wooricard.wpay",
+        "com.wooricard.smartapp"
+      ]
     },
     {
       "issuer": "BC카드",
-      "names": ["BC카드", "비씨카드"],
-      "numbers": ["1588-4000"],
-      "packages": ["kvp.jjy.MispAndroid320"]
+      "names": [
+        "BC카드",
+        "비씨카드"
+      ],
+      "numbers": [
+        "1588-4000"
+      ],
+      "packages": [
+        "kvp.jjy.MispAndroid320"
+      ]
     },
     {
       "issuer": "NH농협카드",
-      "names": ["NH농협카드", "농협카드", "NH카드"],
-      "numbers": ["1588-1600"],
-      "packages": ["nh.smart.nhallonepay", "nh.smart.card", "com.nh.cashcardapp"]
+      "names": [
+        "NH농협카드",
+        "농협카드",
+        "NH카드"
+      ],
+      "numbers": [
+        "1588-1600"
+      ],
+      "packages": [
+        "nh.smart.nhallonepay",
+        "nh.smart.card",
+        "com.nh.cashcardapp"
+      ]
     },
     {
       "issuer": "씨티카드",
-      "names": ["씨티카드", "한국씨티은행"],
-      "numbers": ["1566-1000"],
-      "packages": ["kr.co.citibank.citimobile", "com.citibank.cardapp"]
+      "names": [
+        "씨티카드",
+        "한국씨티은행"
+      ],
+      "numbers": [
+        "1566-1000"
+      ],
+      "packages": [
+        "kr.co.citibank.citimobile",
+        "com.citibank.cardapp"
+      ]
     },
     {
       "issuer": "MG새마을금고",
-      "names": ["MG새마을금고", "새마을금고", "MG카드"],
-      "numbers": ["1599-9000", "1599-1500"],
-      "packages": ["kr.co.kfcc.mobilebank"]
+      "names": [
+        "MG새마을금고",
+        "새마을금고",
+        "MG카드"
+      ],
+      "numbers": [
+        "1599-9000",
+        "1599-1500"
+      ],
+      "packages": [
+        "kr.co.kfcc.mobilebank"
+      ]
     }
   ],
   "patterns": [
@@ -106,35 +188,71 @@
       "issuer": "삼성카드",
       "description": "[삼성카드]2583 / 12월접수 후불하이패스 / 사용합계 / 11,000원",
       "regex": "\\[?\\s*삼성카드\\s*\\]?\\s*([0-9*]{3,8})[\\s\\S]*?([^\\r\\n]*?(?:하이패스|통행료)[^\\r\\n]*)[\\r\\n]+(?:사용|이용)\\s*합계[\\r\\n\\s]*([0-9][0-9,]*)\\s*원",
-      "groups": { "cardLast4": 1, "merchant": 2, "amount": 3 }
+      "groups": {
+        "cardLast4": 1,
+        "merchant": 2,
+        "amount": 3
+      }
     },
     {
       "name": "하나카드 라벨형(금액·카드·사용처·거래시간)",
       "issuer": "하나카드",
-      "description": "금액 12,000원 / 카드 MG+ 하나0*2* / 사용처 새싹약국 / 거래시간 12/04 10:36",
-      "regex": "(?<!누적)금액\\s*([0-9][0-9,]*)\\s*원[\\s\\S]*?카드\\s*[:：]?\\s*([^\\r\\n]*?)([0-9*]{2,10}\\*[0-9*]*|[0-9]{3,4})(?![0-9*])[\\s\\S]*?사용처\\s*[:：]?\\s*([^\\r\\n]+)[\\s\\S]*?(?:거래시간|거래일시|승인일시)\\s*[:：]?\\s*(\\d{1,2}[/.]\\d{1,2})",
-      "groups": { "amount": 1, "cardLast4": 3, "merchant": 4, "date": 5 }
+      "description": "금액 67,640원 / 카드 MG+ 하나0*2* / 사용처 네이버페이 / 거래시간 12/05 14:07 (RCS 멀티라인)",
+      "regex": "(?<!누적)금액\\s*([0-9][0-9,]*)\\s*원[\\s\\S]*?카드\\s*[:：]?\\s*([^\\r\\n]*?)([0-9*]{2,10}\\*[0-9*]*|[0-9]{3,4})(?![0-9*])[\\s\\S]*?사용처\\s*[:：]?\\s*([^\\r\\n]+)[\\s\\S]*?(?:거래시간|거래일시|승인일시)\\s*[:：]?\\s*(\\d{1,2}[/.]\\d{1,2})\\s*(\\d{1,2}:\\d{2})?",
+      "groups": {
+        "amount": 1,
+        "cardLast4": 3,
+        "merchant": 4,
+        "date": 5,
+        "time": 6
+      }
+    },
+    {
+      "name": "하나 Pay 결제 알림(결제·사용처·신용(일시불,카드번호))",
+      "issuer": "하나카드",
+      "description": "(결제) 67,640원 / 네이버페이 / 신용(일시불,0*2*) / 12.05 14:07 / 누적이용금액 1,044,768원",
+      "regex": "\\(?\\s*(?:결제|승인|취소)\\s*\\)?\\s*([0-9][0-9,]*)\\s*원[\\s\\S]*?([^\\r\\n/]+?)\\s*/\\s*(?:신용|체크)(?:\\s*\\([^)\\r\\n]*?([0-9*]{2,10}\\*[0-9*]*|[0-9]{3,4})[^)\\r\\n]*\\))?[\\s\\S]*?(\\d{1,2}[./]\\d{1,2})\\s+(\\d{1,2}:\\d{2})",
+      "groups": {
+        "amount": 1,
+        "cardLast4": 3,
+        "merchant": 2,
+        "date": 4,
+        "time": 5
+      }
     },
     {
       "name": "카드사명+괄호 카드번호 승인",
       "issuer": "",
       "description": "신한카드(1234)승인 홍길동 12,300원 일시불 12/02 13:45 스타벅스",
       "regex": "([가-힣]{2,6}카드)\\s*\\(?\\s*([0-9]{4})\\s*\\)?\\s*승인[\\s\\S]*?([0-9][0-9,]*)\\s*원[\\s\\S]*?(\\d{1,2}[/.]\\d{1,2})\\s*\\d{1,2}:\\d{2}\\s*([^\\r\\n]+)",
-      "groups": { "cardLast4": 2, "amount": 3, "date": 4, "merchant": 5 }
+      "groups": {
+        "cardLast4": 2,
+        "amount": 3,
+        "date": 4,
+        "merchant": 5
+      }
     },
     {
       "name": "카드사명+카드번호 승인 (괄호 없음)",
       "issuer": "",
       "description": "삼성3104승인 이*욱 / 10,100원 일시불 / 11/30 17:31 지에스(GS)25매탄위",
       "regex": "([가-힣]{2,8})\\s*([0-9]{4})\\s*승인[\\s\\S]*?([0-9][0-9,]*)\\s*원[\\s\\S]*?(\\d{1,2}[/.]\\d{1,2})\\s*\\d{1,2}:\\d{2}\\s*([^\\r\\n]+)",
-      "groups": { "cardLast4": 2, "amount": 3, "date": 4, "merchant": 5 }
+      "groups": {
+        "cardLast4": 2,
+        "amount": 3,
+        "date": 4,
+        "merchant": 5
+      }
     },
     {
       "name": "해외 승인",
       "issuer": "",
       "description": "삼성카드(3104) 해외승인 USD 10.50 / 13,800원 12/02 스타벅스 US",
       "regex": "([가-힣]{2,6}카드)\\s*\\(?\\s*([0-9]{4})\\s*\\)?[\\s\\S]{0,40}?해외\\s*승인[\\s\\S]*?([0-9][0-9,]*)\\s*원",
-      "groups": { "cardLast4": 2, "amount": 3 }
+      "groups": {
+        "cardLast4": 2,
+        "amount": 3
+      }
     }
   ]
 }
