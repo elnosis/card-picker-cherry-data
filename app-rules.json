@@ -1,0 +1,94 @@
+{
+  "version": "2026-12-24.1",
+  "updatedAt": "2026-12-24T11:20:00+09:00",
+  "schema": 1,
+  "note": "카드사·페이 앱의 패키지명 목록. 알림 읽기에서 등록된 카드사·페이 앱 알림만 처리하도록 거르는 데 쓰고, 앱은 ETag 로 바뀐 경우에만 내려받아 실패하면 내장 규칙으로 동작합니다. 패키지명은 국내 PG 개발자 문서에 공개된 앱카드 패키지입니다.",
+  "apps": [
+    {
+      "name": "삼성카드",
+      "packages": [
+        "kr.co.samsungcard.mpocket",
+        "net.ib.android.smcard"
+      ]
+    },
+    {
+      "name": "삼성월렛",
+      "packages": [
+        "com.samsung.android.spay",
+        "com.samsung.android.spaylite"
+      ]
+    },
+    {
+      "name": "신한카드",
+      "packages": [
+        "com.shcard.smartpay",
+        "com.shinhancard.smartshinhan",
+        "com.shinhan.smartcaremgr"
+      ]
+    },
+    {
+      "name": "KB국민카드",
+      "packages": [
+        "com.kbcard.cxh.appcard",
+        "com.kbstar.reboot",
+        "com.kbstar.kbbank"
+      ]
+    },
+    {
+      "name": "현대카드",
+      "packages": [
+        "com.hyundaicard.appcard"
+      ]
+    },
+    {
+      "name": "롯데카드",
+      "packages": [
+        "com.lcacApp",
+        "com.lotte.lpay",
+        "com.lottemembers.android"
+      ]
+    },
+    {
+      "name": "하나카드",
+      "packages": [
+        "com.hanaskcard.paycla",
+        "com.hanaskcard.rocomo.potal",
+        "kr.co.hanamembers.hmscustomer"
+      ]
+    },
+    {
+      "name": "우리카드",
+      "packages": [
+        "com.wooricard.wpay",
+        "com.wooricard.smartapp"
+      ]
+    },
+    {
+      "name": "BC카드",
+      "packages": [
+        "kvp.jjy.MispAndroid320"
+      ]
+    },
+    {
+      "name": "NH농협카드",
+      "packages": [
+        "nh.smart.nhallonepay",
+        "nh.smart.card",
+        "com.nh.cashcardapp"
+      ]
+    },
+    {
+      "name": "씨티카드",
+      "packages": [
+        "kr.co.citibank.citimobile",
+        "com.citibank.cardapp"
+      ]
+    },
+    {
+      "name": "MG새마을금고",
+      "packages": [
+        "kr.co.kfcc.mobilebank"
+      ]
+    }
+  ]
+}

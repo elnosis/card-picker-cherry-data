@@ -3,6 +3,7 @@
 카드 피커 체리 안드로이드 앱이 원격으로 내려받는 공개 정적 데이터입니다.
 
 - `sms-rules.json` — 카드사 이용 안내 문자의 발신번호·키워드·파싱 정규식
+- `app-rules.json` — 카드사·페이 앱 패키지명 목록 (알림 읽기 대상)
 - `benefits-manifest.json` — 혜택 데이터 버전과 파일 목록
 - `card-benefits.csv` — 카드 상품 혜택 (제공=카드)
 - `membership-benefits.csv` — 멤버십 혜택 (제공=멤버십사)
@@ -11,6 +12,7 @@
 
 GitHub Pages:
 - https://elnosis.github.io/card-picker-cherry-data/sms-rules.json
+- https://raw.githubusercontent.com/elnosis/card-picker-cherry-data/main/app-rules.json
 - https://elnosis.github.io/card-picker-cherry-data/benefits-manifest.json
 - https://elnosis.github.io/card-picker-cherry-data/card-benefits.csv
 - https://elnosis.github.io/card-picker-cherry-data/membership-benefits.csv

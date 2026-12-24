@@ -1,8 +1,8 @@
 {
-  "version": "2026-12-07.1",
-  "updatedAt": "2026-12-07T21:30:00+09:00",
+  "version": "2026-12-24.1",
+  "updatedAt": "2026-12-24T11:20:00+09:00",
   "schema": 1,
-  "note": "카드사별 이용 안내 문자 발신번호·키워드·파싱 정규식. 앱은 ETag 로 바뀐 경우에만 내려받고, 실패하면 내장 규칙으로 동작합니다. 발신번호는 카드사 대표 고객센터 번호이며, 앱 패키지명은 국내 PG 개발자 문서에 공개된 앱카드 패키지입니다.",
+  "note": "카드사별 이용 안내 문자 발신번호·키워드·파싱 정규식. 앱은 ETag 로 바뀐 경우에만 내려받고, 실패하면 내장 규칙으로 동작합니다. 발신번호는 카드사 대표 고객센터 번호입니다. 카드사·페이 앱 패키지명은 app-rules.json 에 따로 둡니다.",
   "usageKeywords": [
     "승인",
     "결제",
@@ -26,12 +26,6 @@
       "numbers": [
         "1588-8700",
         "1588-8900"
-      ],
-      "packages": [
-        "kr.co.samsungcard.mpocket",
-        "net.ib.android.smcard",
-        "com.samsung.android.spay",
-        "com.samsung.android.spaylite"
       ]
     },
     {
@@ -42,11 +36,6 @@
       ],
       "numbers": [
         "1544-7000"
-      ],
-      "packages": [
-        "com.shcard.smartpay",
-        "com.shinhancard.smartshinhan",
-        "com.shinhan.smartcaremgr"
       ]
     },
     {
@@ -58,11 +47,6 @@
       ],
       "numbers": [
         "1588-1688"
-      ],
-      "packages": [
-        "com.kbcard.cxh.appcard",
-        "com.kbstar.reboot",
-        "com.kbstar.kbbank"
       ]
     },
     {
@@ -73,9 +57,6 @@
       ],
       "numbers": [
         "1577-6000"
-      ],
-      "packages": [
-        "com.hyundaicard.appcard"
       ]
     },
     {
@@ -85,11 +66,6 @@
       ],
       "numbers": [
         "1588-8100"
-      ],
-      "packages": [
-        "com.lcacApp",
-        "com.lotte.lpay",
-        "com.lottemembers.android"
       ]
     },
     {
@@ -101,11 +77,6 @@
       "numbers": [
         "1800-1111",
         "1599-1155"
-      ],
-      "packages": [
-        "com.hanaskcard.paycla",
-        "com.hanaskcard.rocomo.potal",
-        "kr.co.hanamembers.hmscustomer"
       ]
     },
     {
@@ -117,10 +88,6 @@
       "numbers": [
         "1588-9955",
         "1599-5000"
-      ],
-      "packages": [
-        "com.wooricard.wpay",
-        "com.wooricard.smartapp"
       ]
     },
     {
@@ -131,9 +98,6 @@
       ],
       "numbers": [
         "1588-4000"
-      ],
-      "packages": [
-        "kvp.jjy.MispAndroid320"
       ]
     },
     {
@@ -145,11 +109,6 @@
       ],
       "numbers": [
         "1588-1600"
-      ],
-      "packages": [
-        "nh.smart.nhallonepay",
-        "nh.smart.card",
-        "com.nh.cashcardapp"
       ]
     },
     {
@@ -160,10 +119,6 @@
       ],
       "numbers": [
         "1566-1000"
-      ],
-      "packages": [
-        "kr.co.citibank.citimobile",
-        "com.citibank.cardapp"
       ]
     },
     {
@@ -176,9 +131,6 @@
       "numbers": [
         "1599-9000",
         "1599-1500"
-      ],
-      "packages": [
-        "kr.co.kfcc.mobilebank"
       ]
     }
   ],
